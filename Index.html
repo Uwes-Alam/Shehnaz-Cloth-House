@@ -1,0 +1,153 @@
+﻿<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Shehnaz Cloth House | Fabrics, Craft & Custom Clothing</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Poppins:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#8d6f75",
+                        "inverse-primary": "#ffb1c2",
+                        "inverse-surface": "#30302f",
+                        "tertiary-fixed": "#ffe088",
+                        "inverse-on-surface": "#f2f0ee",
+                        "surface-dim": "#dbdad8",
+                        "on-surface": "#1b1c1b",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#c2185b",
+                        "surface-container-highest": "#e4e2e0",
+                        "tertiary": "#735c00",
+                        "secondary": "#665c5e",
+                        "background": "#fbf9f7",
+                        "on-secondary-fixed": "#211a1c",
+                        "secondary-fixed": "#eedfe2",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#ffd9df",
+                        "on-surface-variant": "#594045",
+                        "on-secondary-fixed-variant": "#4e4447",
+                        "surface-container-low": "#f5f3f1",
+                        "primary": "#9b0044",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-tint": "#b90c55",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "outline-variant": "#e1bec4",
+                        "on-tertiary-container": "#4e3d00",
+                        "primary-fixed-dim": "#ffb1c2",
+                        "on-primary-fixed": "#3f0018",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#fbf9f7",
+                        "on-error-container": "#93000a",
+                        "surface": "#fbf9f7",
+                        "on-background": "#1b1c1b",
+                        "surface-container": "#efedec",
+                        "primary-fixed": "#ffd9df",
+                        "on-secondary-container": "#6c6264",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#cba72f",
+                        "secondary-container": "#eedfe2",
+                        "surface-container-high": "#e9e8e6",
+                        "on-primary-fixed-variant": "#8f003f",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#d1c3c6",
+                        "on-tertiary-fixed": "#241a00",
+                        "surface-variant": "#e4e2e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "label-caps": ["Poppins"],
+                        "body-sm": ["Poppins"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Poppins"],
+                        "body-md": ["Poppins"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "fontWeight": "700" }],
+                        "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        #info-home { display: block; }
+        .info-reveal { animation: info-rise .7s ease both; }
+        @keyframes info-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .luxury-shadow {
+            box-shadow: 0 10px 30px -10px rgba(194, 24, 91, 0.1);
+        }
+
+        .editorial-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .editorial-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+    <main id="info-home" class="bg-[#f8f3ee] text-[#211b1c]">
+        <header class="sticky top-0 z-50 border-b border-[#211b1c]/10 bg-[#f8f3ee]/95 backdrop-blur">
+            <nav class="mx-auto flex h-20 max-w-6xl items-center justify-between px-5 lg:px-8">
+                <a href="#info-home" class="flex items-center gap-3"><img src="logo.png" alt="Shehnaz Cloth House logo" class="h-12 w-12 object-contain" /><span class="font-headline-md text-lg font-semibold leading-tight text-primary">Shehnaz Cloth<br />House</span></a>
+                <div class="hidden items-center gap-8 text-sm font-semibold md:flex"><a href="#about" class="hover:text-primary">About us</a><a href="#what-we-do" class="hover:text-primary">What we do</a><a href="#work" class="hover:text-primary">Our work</a><a href="#contact" class="border-b-2 border-primary pb-1 text-primary">Contact</a></div>
+                <a href="https://wa.me/918860780692" target="_blank" rel="noopener" aria-label="Message Shehnaz Cloth House on WhatsApp" class="flex h-11 w-11 items-center justify-center rounded-full bg-primary text-white hover:bg-primary-container"><span class="material-symbols-outlined">chat</span></a>
+            </nav>
+        </header>
+        <section class="relative overflow-hidden border-b border-[#211b1c]/10 bg-[#f8f3ee]" style="background-image: linear-gradient(90deg, rgba(248, 243, 238, .98) 0%, rgba(248, 243, 238, .88) 42%, rgba(248, 243, 238, .2) 100%), url('images/ChatGPT Image Aug 10, 2026, 01_41_47 PM.png'); background-size: cover; background-position: center 30%;"><div class="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-28"><div class="info-reveal max-w-3xl"><p class="font-label-caps text-[11px] font-bold tracking-[.18em] text-primary">A family cloth house</p><h1 class="mt-5 max-w-2xl font-display-lg text-5xl leading-[1.05] md:text-7xl">Beautiful fabric.<br /><em class="font-medium text-primary">Thoughtfully made.</em></h1><p class="mt-7 max-w-2xl text-lg leading-8 text-[#211b1c]/70">Shehnaz Cloth House brings together carefully chosen fabrics, Indian textile traditions, and personal clothing services for people who value how a garment feels and lasts.</p><div class="mt-9 flex flex-wrap gap-4"><a href="#what-we-do" class="rounded-full bg-primary px-7 py-4 text-sm font-bold text-white hover:bg-primary-container">Discover what we do</a><a href="#contact" class="rounded-full border border-primary px-7 py-4 text-sm font-bold text-primary hover:bg-primary hover:text-white">Talk to us</a></div></div></div></section>
+        <section id="about" class="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-28"><div class="grid gap-12 md:grid-cols-[.7fr_1fr] md:gap-24"><div><p class="font-label-caps text-[11px] font-bold tracking-[.18em] text-primary">Our story</p><h2 class="mt-4 max-w-md font-display-lg text-4xl leading-tight md:text-5xl">A cloth house built around trust.</h2></div><div class="space-y-5 text-lg leading-8 text-[#211b1c]/70"><p>We help our customers find clothing and textiles that feel personal, practical, and unmistakably their own. From everyday fabrics to occasion wear, our eye is always on quality, comfort, and finish.</p><p>Our work is rooted in the warmth of a good in-person conversation: understanding what you need, showing you honest options, and helping you make something you will enjoy wearing.</p></div></div></section>
+        <section id="what-we-do" class="bg-[#211b1c] py-20 text-[#f8f3ee] lg:py-28"><div class="mx-auto max-w-6xl px-5 lg:px-8"><div class="mb-12 max-w-2xl"><p class="font-label-caps text-[11px] font-bold tracking-[.18em] text-[#d6a866]">What we do</p><h2 class="mt-4 font-display-lg text-4xl md:text-5xl">From choosing the cloth to finishing the look.</h2></div><div class="grid gap-px bg-[#f8f3ee]/20 md:grid-cols-2 lg:grid-cols-4"><article class="bg-[#211b1c] p-8"><span class="material-symbols-outlined text-4xl text-[#d6a866]">texture</span><h3 class="mt-8 font-headline-md text-2xl">Fabrics & materials</h3><p class="mt-4 leading-7 text-[#f8f3ee]/65">A considered selection of unstitched materials, textures, colours, and embellishments for every kind of wardrobe.</p></article><article class="bg-[#211b1c] p-8"><span class="material-symbols-outlined text-4xl text-[#d6a866]">apparel</span><h3 class="mt-8 font-headline-md text-2xl">Stitched clothing</h3><p class="mt-4 leading-7 text-[#f8f3ee]/65">Finished suits and Indian wear made to bring together the right silhouette, fabric, and details.</p></article><article class="bg-[#211b1c] p-8"><span class="material-symbols-outlined text-4xl text-[#d6a866]">content_cut</span><h3 class="mt-8 font-headline-md text-2xl">Sewing clothes</h3><p class="mt-4 leading-7 text-[#f8f3ee]/65">Professional sewing and alterations shaped to your measurements, style, and everyday comfort.</p></article><article class="bg-[#211b1c] p-8"><span class="material-symbols-outlined text-4xl text-[#d6a866]">design_services</span><h3 class="mt-8 font-headline-md text-2xl">Personal guidance</h3><p class="mt-4 leading-7 text-[#f8f3ee]/65">Friendly help with fabrics, styling, custom requirements, and finding something that suits your occasion.</p></article></div></div></section>
+        <section id="work" class="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-28"><p class="font-label-caps text-[11px] font-bold tracking-[.18em] text-primary">A glimpse of our work</p><h2 class="mt-3 font-display-lg text-4xl md:text-5xl">Colour, texture, character.</h2><div class="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4"><img src="images/ChatGPT Image Aug 10, 2026, 01_41_47 PM.png" alt="Crimson stitched suit detail" class="h-72 w-full object-cover md:h-96" /><img src="images/ChatGPT Image Aug 10, 2026, 02_19_38 PM.png" alt="Emerald stitched suit detail" class="mt-10 h-72 w-full object-cover md:h-96" /><img src="images/ChatGPT Image Aug 10, 2026, 02_16_10 PM.png" alt="Maroon traditional textile" class="h-72 w-full object-cover md:h-96" /><img src="images/1ac23905-807b-41b1-a2c8-b08de6456148.png" alt="Ivory embroidered material" class="mt-10 h-72 w-full object-cover md:h-96" /></div></section>
+        <section id="contact" class="bg-[#d9b4a8] py-20 lg:py-24"><div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-[1fr_auto] md:items-end lg:px-8"><div><p class="font-label-caps text-[11px] font-bold tracking-[.18em] text-[#7d1d3c]">Come and talk textiles</p><h2 class="mt-4 max-w-2xl font-display-lg text-4xl leading-tight md:text-6xl">Tell us what you are looking for.</h2><p class="mt-5 max-w-xl text-lg leading-8 text-[#211b1c]/70">For fabric enquiries, custom clothing, or a simple conversation about an upcoming occasion, send us a message.</p></div><a href="https://wa.me/918860780692" target="_blank" rel="noopener" class="inline-flex items-center gap-3 rounded-full bg-[#211b1c] px-7 py-4 text-sm font-bold text-white hover:bg-[#7d1d3c]"><span class="material-symbols-outlined">chat</span> Message us on WhatsApp</a></div></section>
+        <footer class="bg-[#211b1c] text-[#f8f3ee]"><div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-12 md:flex-row md:items-center md:justify-between lg:px-8"><div class="flex items-center gap-3"><img src="logo.png" alt="Shehnaz Cloth House logo" class="h-11 w-11 object-contain" /><p class="font-headline-md text-xl">Shehnaz Cloth House</p></div><div class="text-sm leading-7 text-[#f8f3ee]/60"><p>Fabrics, stitched clothing, and personal service.</p><a href="https://wa.me/918860780692" class="text-[#d6a866] hover:text-white">+91 88607 80692</a></div></div><div class="border-t border-[#f8f3ee]/10 px-5 py-5 text-center text-xs text-[#f8f3ee]/40">© 2026 Shehnaz Cloth House. All rights reserved.</div></footer>
+    </main>
+</body>
+
+</html>
